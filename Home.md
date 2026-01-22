@@ -2,4 +2,6 @@
 
 ## 使い方
 
-あなたの名前を入力して、診断するボタンをおしてください。
+<i>あなたの名前を入力して、診断するボタンをおしてください。</i>
+
+<b>[こちらのリンクから遊べます](https://onipaa-hi.github.io/assessment/assessment.html)</b>
